@@ -1,0 +1,143 @@
+////////////////////////////////////////////////////////////////////////////////
+// Copyright (c) 1995-2013 Xilinx, Inc.  All rights reserved.
+////////////////////////////////////////////////////////////////////////////////
+//   ____  ____ 
+//  /   /\/   / 
+// /___/  \  /    Vendor: Xilinx 
+// \   \   \/     Version : 14.7
+//  \   \         Application : sch2hdl
+//  /   /         Filename : COUNT_00_59.vf
+// /___/   /\     Timestamp : 12/15/2021 22:12:15
+// \   \  /  \ 
+//  \___\/\___\ 
+//
+//Command: sch2hdl -intstyle ise -family spartan6 -verilog C:/Users/66898/Desktop/digital-system-fundamentals-2019-master/lab_7/COUNT_00_59.vf -w C:/Users/66898/Desktop/digital-system-fundamentals-2019-master/lab_7/COUNT_00_59.sch
+//Design Name: COUNT_00_59
+//Device: spartan6
+//Purpose:
+//    This verilog netlist is translated from an ECS schematic.It can be 
+//    synthesized and simulated, but it should not be modified. 
+//
+`timescale 100 ps / 10 ps
+
+module CD4CE_HXILINX_COUNT_00_59(CEO, Q0, Q1, Q2, Q3, TC, C, CE, CLR);
+   
+   parameter TERMINAL_COUNT = 4'b1001;
+   
+   output             CEO;
+   output             Q0;
+   output             Q1;
+   output             Q2;
+   output             Q3;
+   output             TC;
+
+   input 	      C;	
+   input 	      CE;	
+   input 	      CLR;	
+   
+   reg                Q0;
+   reg                Q1;
+   reg                Q2;
+   reg                Q3;
+   
+   always @(posedge C or posedge CLR)
+     begin
+	if (CLR)
+	  {Q3, Q2, Q1, Q0} <= 4'b0000;
+
+	else if (CE)
+          begin
+             if ({Q3,Q2,Q1,Q0} == 4'b1001)
+               {Q3,Q2,Q1,Q0} <= 4'b0000;
+             else if({Q3,Q2,Q1,Q0} == 4'b1011)
+               {Q3,Q2,Q1,Q0} <= 4'b0110;
+             else if({Q3,Q2,Q1,Q0} == 4'b1101)
+               {Q3,Q2,Q1,Q0} <= 4'b0100;
+             else if({Q3,Q2,Q1,Q0} == 4'b1111)
+               {Q3,Q2,Q1,Q0} <= 4'b0010;
+            
+             else
+	      {Q3, Q2, Q1,Q0} <= {Q3, Q2, Q1,Q0} + 1;
+          end
+     end
+   
+   assign CEO = TC & CE;
+   assign TC = CLR ? 1'b0 : ({Q3, Q2, Q1, Q0} == TERMINAL_COUNT);
+   
+endmodule
+`timescale 1ns / 1ps
+
+module COUNT_00_59(CE, 
+                   CLR, 
+                   C_IN, 
+                   CEO, 
+                   OUT_1_0, 
+                   OUT_1_1, 
+                   OUT_1_2, 
+                   OUT_1_3, 
+                   OUT_10_0, 
+                   OUT_10_1, 
+                   OUT_10_2, 
+                   OUT_10_3);
+
+    input CE;
+    input CLR;
+    input C_IN;
+   output CEO;
+   output OUT_1_0;
+   output OUT_1_1;
+   output OUT_1_2;
+   output OUT_1_3;
+   output OUT_10_0;
+   output OUT_10_1;
+   output OUT_10_2;
+   output OUT_10_3;
+   
+   wire XLXN_35;
+   wire XLXN_247;
+   wire XLXN_248;
+   wire XLXN_267;
+   wire OUT_10_0_DUMMY;
+   wire OUT_10_1_DUMMY;
+   wire OUT_10_2_DUMMY;
+   wire OUT_10_3_DUMMY;
+   wire CEO_DUMMY;
+   
+   assign CEO = CEO_DUMMY;
+   assign OUT_10_0 = OUT_10_0_DUMMY;
+   assign OUT_10_1 = OUT_10_1_DUMMY;
+   assign OUT_10_2 = OUT_10_2_DUMMY;
+   assign OUT_10_3 = OUT_10_3_DUMMY;
+   (* HU_SET = "XLXI_1_12" *) 
+   CD4CE_HXILINX_COUNT_00_59  XLXI_1 (.C(C_IN), 
+                                     .CE(CE), 
+                                     .CLR(CLR), 
+                                     .CEO(XLXN_35), 
+                                     .Q0(OUT_1_0), 
+                                     .Q1(OUT_1_1), 
+                                     .Q2(OUT_1_2), 
+                                     .Q3(OUT_1_3), 
+                                     .TC());
+   (* HU_SET = "XLXI_2_13" *) 
+   CD4CE_HXILINX_COUNT_00_59  XLXI_2 (.C(C_IN), 
+                                     .CE(XLXN_35), 
+                                     .CLR(XLXN_267), 
+                                     .CEO(), 
+                                     .Q0(OUT_10_0_DUMMY), 
+                                     .Q1(OUT_10_1_DUMMY), 
+                                     .Q2(OUT_10_2_DUMMY), 
+                                     .Q3(OUT_10_3_DUMMY), 
+                                     .TC());
+   INV  XLXI_48 (.I(OUT_10_0_DUMMY), 
+                .O(XLXN_247));
+   INV  XLXI_49 (.I(OUT_10_3_DUMMY), 
+                .O(XLXN_248));
+   AND4  XLXI_50 (.I0(XLXN_248), 
+                 .I1(OUT_10_2_DUMMY), 
+                 .I2(OUT_10_1_DUMMY), 
+                 .I3(XLXN_247), 
+                 .O(CEO_DUMMY));
+   OR2  XLXI_57 (.I0(CEO_DUMMY), 
+                .I1(CLR), 
+                .O(XLXN_267));
+endmodule

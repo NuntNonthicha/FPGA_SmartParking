@@ -1,0 +1,1 @@
+xc3sprog -c ftdi -L -v -p 0 main.bit && PAUSE

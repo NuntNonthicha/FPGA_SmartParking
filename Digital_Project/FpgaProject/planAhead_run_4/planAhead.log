@@ -1,0 +1,120 @@
+#-----------------------------------------------------------
+# PlanAhead v14.7
+# Build 321239 by xbuild on Fri Sep 27 19:31:35 MDT 2013
+# Start of session at: Wed Dec 15 22:12:19 2021
+# Process ID: 2508
+# Log file: C:/Users/66898/Desktop/digital-system-fundamentals-2019-master/lab_7/planAhead_run_4/planAhead.log
+# Journal file: C:/Users/66898/Desktop/digital-system-fundamentals-2019-master/lab_7/planAhead_run_4/planAhead.jou
+#-----------------------------------------------------------
+INFO: [Common 17-78] Attempting to get a license: PlanAhead
+INFO: [Common 17-290] Got license for PlanAhead
+INFO: [Device 21-36] Loading parts and site information from C:/Xilinx/14.7/ISE_DS/PlanAhead/data/parts/arch.xml
+Parsing RTL primitives file [C:/Xilinx/14.7/ISE_DS/PlanAhead/data/parts/xilinx/rtl/prims/rtl_prims.xml]
+Finished parsing RTL primitives file [C:/Xilinx/14.7/ISE_DS/PlanAhead/data/parts/xilinx/rtl/prims/rtl_prims.xml]
+start_gui
+source C:/Users/66898/Desktop/digital-system-fundamentals-2019-master/lab_7/pa.fromHdl.tcl
+# create_project -name lab7 -dir "C:/Users/66898/Desktop/digital-system-fundamentals-2019-master/lab_7/planAhead_run_4" -part xc6slx9tqg144-3
+# set_param project.pinAheadLayout yes
+# set srcset [get_property srcset [current_run -impl]]
+# set_property target_constrs_file "main.ucf" [current_fileset -constrset]
+Adding file 'C:/Users/66898/Desktop/digital-system-fundamentals-2019-master/lab_7/main.ucf' to fileset 'constrs_1'
+# set hdlfile [add_files [list {CLK_DIV_5.vf}]]
+# set_property file_type Verilog $hdlfile
+# set_property library work $hdlfile
+# set hdlfile [add_files [list {CLK_DIV_2.vf}]]
+# set_property file_type Verilog $hdlfile
+# set_property library work $hdlfile
+# set hdlfile [add_files [list {COUNT_00_99.vf}]]
+# set_property file_type Verilog $hdlfile
+# set_property library work $hdlfile
+# set hdlfile [add_files [list {COUNT_00_59.vf}]]
+# set_property file_type Verilog $hdlfile
+# set_property library work $hdlfile
+# set hdlfile [add_files [list {CLK_DIV_10.vf}]]
+# set_property file_type Verilog $hdlfile
+# set_property library work $hdlfile
+# set hdlfile [add_files [list {state.vf}]]
+# set_property file_type Verilog $hdlfile
+# set_property library work $hdlfile
+# set hdlfile [add_files [list {seven_segment_circuit.vf}]]
+# set_property file_type Verilog $hdlfile
+# set_property library work $hdlfile
+# set hdlfile [add_files [list {MUX4_4.vf}]]
+# set_property file_type Verilog $hdlfile
+# set_property library work $hdlfile
+# set hdlfile [add_files [list {COUNTER0_9.vf}]]
+# set_property file_type Verilog $hdlfile
+# set_property library work $hdlfile
+# set hdlfile [add_files [list {COUNTER.vf}]]
+# set_property file_type Verilog $hdlfile
+# set_property library work $hdlfile
+# set hdlfile [add_files [list {CLK_DIV_TO_5OHZ.vf}]]
+# set_property file_type Verilog $hdlfile
+# set_property library work $hdlfile
+# set hdlfile [add_files [list {CLK_DIV_20M.vf}]]
+# set_property file_type Verilog $hdlfile
+# set_property library work $hdlfile
+# set hdlfile [add_files [list {Clear.vf}]]
+# set_property file_type Verilog $hdlfile
+# set_property library work $hdlfile
+# set hdlfile [add_files [list {main.vf}]]
+# set_property file_type Verilog $hdlfile
+# set_property library work $hdlfile
+# set_property top main $srcset
+# add_files [list {main.ucf}] -fileset [get_property constrset [current_run]]
+# open_rtl_design -part xc6slx9tqg144-3
+Using Verific elaboration
+Parsing VHDL file "C:/Xilinx/14.7/ISE_DS/PlanAhead/data/parts/xilinx/rtl/lib/synplify/synattr.vhd" into library synplify
+Analyzing Verilog file "C:/Users/66898/Desktop/digital-system-fundamentals-2019-master/lab_7/main.vf" into library work
+Loading clock regions from C:/Xilinx/14.7/ISE_DS/PlanAhead/data\parts/xilinx/spartan6/spartan6lx/xc6slx9/ClockRegion.xml
+Loading clock buffers from C:/Xilinx/14.7/ISE_DS/PlanAhead/data\parts/xilinx/spartan6/spartan6lx/xc6slx9/ClockBuffers.xml
+Loading package pin functions from C:/Xilinx/14.7/ISE_DS/PlanAhead/data\parts/xilinx/spartan6/PinFunctions.xml...
+Loading package from C:/Xilinx/14.7/ISE_DS/PlanAhead/data\parts/xilinx/spartan6/spartan6lx/xc6slx9/tqg144/Package.xml
+Loading io standards from C:/Xilinx/14.7/ISE_DS/PlanAhead/data\./parts/xilinx/spartan6/IOStandards.xml
+Loading device configuration modes from C:/Xilinx/14.7/ISE_DS/PlanAhead/data\parts/xilinx/spartan6/ConfigModes.xml
+Loading list of drcs for the architecture : C:/Xilinx/14.7/ISE_DS/PlanAhead/data\./parts/xilinx/spartan6/drc.xml
+CRITICAL WARNING: [Constraints 18-5] Cannot loc terminal 'XLXI_3/A0' at site P58, Signal XLXI_3/A0 is neither single nor differential [C:/Users/66898/Desktop/digital-system-fundamentals-2019-master/lab_7/main.vf:598]
+CRITICAL WARNING: [Constraints 18-5] Cannot loc instance 'XLXI_5/XLXI_1/S1_GND_14_o_MUX_4' at site P58, Unknown instance type 'RTL_MUX' [C:/Users/66898/Desktop/digital-system-fundamentals-2019-master/lab_7/main.vf:598]
+CRITICAL WARNING: [Constraints 18-5] Cannot loc terminal 'XLXI_3/A1' at site P57, Signal XLXI_3/A1 is neither single nor differential [C:/Users/66898/Desktop/digital-system-fundamentals-2019-master/lab_7/main.vf:600]
+CRITICAL WARNING: [Constraints 18-5] Cannot loc instance 'XLXI_5/XLXI_2/S1_GND_14_o_MUX_4' at site P57, Unknown instance type 'RTL_MUX' [C:/Users/66898/Desktop/digital-system-fundamentals-2019-master/lab_7/main.vf:600]
+CRITICAL WARNING: [Constraints 18-5] Cannot loc terminal 'XLXI_3/A2' at site P56, Signal XLXI_3/A2 is neither single nor differential [C:/Users/66898/Desktop/digital-system-fundamentals-2019-master/lab_7/main.vf:602]
+CRITICAL WARNING: [Constraints 18-5] Cannot loc instance 'XLXI_5/XLXI_3/S1_GND_14_o_MUX_4' at site P56, Unknown instance type 'RTL_MUX' [C:/Users/66898/Desktop/digital-system-fundamentals-2019-master/lab_7/main.vf:602]
+CRITICAL WARNING: [Constraints 18-5] Cannot loc terminal 'XLXI_3/A3' at site P55, Signal XLXI_3/A3 is neither single nor differential [C:/Users/66898/Desktop/digital-system-fundamentals-2019-master/lab_7/main.vf:604]
+CRITICAL WARNING: [Constraints 18-5] Cannot loc instance 'XLXI_5/XLXI_4/S1_GND_14_o_MUX_4' at site P55, Unknown instance type 'RTL_MUX' [C:/Users/66898/Desktop/digital-system-fundamentals-2019-master/lab_7/main.vf:604]
+CRITICAL WARNING: [Constraints 18-5] Cannot loc terminal 'XLXI_3/a' at site P41, Signal XLXI_3/a is neither single nor differential [C:/Users/66898/Desktop/digital-system-fundamentals-2019-master/lab_7/main.vf:606]
+CRITICAL WARNING: [Constraints 18-5] Cannot loc terminal 'XLXI_3/b' at site P40, Signal XLXI_3/b is neither single nor differential [C:/Users/66898/Desktop/digital-system-fundamentals-2019-master/lab_7/main.vf:608]
+CRITICAL WARNING: [Constraints 18-5] Cannot loc terminal 'XLXI_3/c' at site P35, Signal XLXI_3/c is neither single nor differential [C:/Users/66898/Desktop/digital-system-fundamentals-2019-master/lab_7/main.vf:610]
+CRITICAL WARNING: [Constraints 18-5] Cannot loc terminal 'XLXI_3/d' at site P34, Signal XLXI_3/d is neither single nor differential [C:/Users/66898/Desktop/digital-system-fundamentals-2019-master/lab_7/main.vf:612]
+CRITICAL WARNING: [Constraints 18-5] Cannot loc terminal 'XLXI_3/e' at site P32, Signal XLXI_3/e is neither single nor differential [C:/Users/66898/Desktop/digital-system-fundamentals-2019-master/lab_7/main.vf:614]
+CRITICAL WARNING: [Constraints 18-5] Cannot loc terminal 'XLXI_3/f' at site P29, Signal XLXI_3/f is neither single nor differential [C:/Users/66898/Desktop/digital-system-fundamentals-2019-master/lab_7/main.vf:616]
+CRITICAL WARNING: [Constraints 18-5] Cannot loc terminal 'XLXI_3/g' at site P27, Signal XLXI_3/g is neither single nor differential [C:/Users/66898/Desktop/digital-system-fundamentals-2019-master/lab_7/main.vf:618]
+Parsing UCF File [C:/Users/66898/Desktop/digital-system-fundamentals-2019-master/lab_7/main.ucf]
+Finished Parsing UCF File [C:/Users/66898/Desktop/digital-system-fundamentals-2019-master/lab_7/main.ucf]
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Phase 0 | Netlist Checksum: 8e554254
+update_compile_order -fileset sim_1
+startgroup
+set_property package_pin P79 [get_ports P79]
+endgroup
+startgroup
+set_property package_pin P80 [get_ports P80]
+endgroup
+startgroup
+set_property package_pin P81 [get_ports P81]
+endgroup
+startgroup
+set_property package_pin P82 [get_ports P82]
+endgroup
+save_constraints
+exit
+ERROR: [PlanAhead 12-106] *** Exception: ui.h.b: Found deleted key in HTclEventBroker. Verify if the classes listed here call cleanup()
+HTclEvent: SIGNAL_BUS_MODIFY   Classes: ui.views.aR 
+HTclEvent: DEBUG_PORT_CONFIG_CHANGE   Classes: ui.views.aR 
+HTclEvent: DEBUG_CORE_CONFIG_CHANGE   Classes: ui.views.aR 
+HTclEvent: SIGNAL_MODIFY   Classes: ui.views.aR 
+ (See C:/Users/66898/Desktop/digital-system-fundamentals-2019-master/lab_7\planAhead_pid2508.debug)
+ERROR: [Common 17-39] 'stop_gui' failed due to earlier errors.
+INFO: [Common 17-206] Exiting PlanAhead at Wed Dec 15 22:12:52 2021...
+INFO: [Common 17-83] Releasing license: PlanAhead

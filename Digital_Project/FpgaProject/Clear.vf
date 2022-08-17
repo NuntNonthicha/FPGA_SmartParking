@@ -1,0 +1,38 @@
+////////////////////////////////////////////////////////////////////////////////
+// Copyright (c) 1995-2013 Xilinx, Inc.  All rights reserved.
+////////////////////////////////////////////////////////////////////////////////
+//   ____  ____ 
+//  /   /\/   / 
+// /___/  \  /    Vendor: Xilinx 
+// \   \   \/     Version : 14.7
+//  \   \         Application : sch2hdl
+//  /   /         Filename : Clear.vf
+// /___/   /\     Timestamp : 12/15/2021 17:26:14
+// \   \  /  \ 
+//  \___\/\___\ 
+//
+//Command: sch2hdl -intstyle ise -family spartan6 -verilog C:/Users/66898/Desktop/digital-system-fundamentals-2019-master/lab_7/Clear.vf -w C:/Users/66898/Desktop/digital-system-fundamentals-2019-master/lab_7/Clear.sch
+//Design Name: Clear
+//Device: spartan6
+//Purpose:
+//    This verilog netlist is translated from an ECS schematic.It can be 
+//    synthesized and simulated, but it should not be modified. 
+//
+`timescale 1ns / 1ps
+
+module Clear(Input, 
+             SW, 
+             Output);
+
+    input Input;
+    input SW;
+   output Output;
+   
+   wire XLXN_16;
+   
+   INV  XLXI_7 (.I(Input), 
+               .O(XLXN_16));
+   AND2  XLXI_8 (.I0(SW), 
+                .I1(XLXN_16), 
+                .O(Output));
+endmodule

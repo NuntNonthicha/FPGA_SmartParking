@@ -1,0 +1,29 @@
+<?xml version="1.0"?>
+<Interface Version="1" Minor="1">
+	<Ifc Id="ROOT" Top="1">
+		<Port Id="cleartime" Dir="IN"/>
+		<Port Id="ir_sensor" Dir="IN"/>
+		<Port Id="OSC" Dir="IN"/>
+		<Port Id="PB_1" Dir="IN"/>
+		<Port Id="PB_2" Dir="IN"/>
+		<Port Id="COM1" Dir="OUT"/>
+		<Port Id="COM2" Dir="OUT"/>
+		<Port Id="COM3" Dir="OUT"/>
+		<Port Id="DOT" Dir="OUT"/>
+		<Port Id="P16" Dir="OUT"/>
+		<Port Id="P23" Dir="OUT"/>
+		<Port Id="P79" Dir="OUT"/>
+		<Port Id="P80" Dir="OUT"/>
+		<Port Id="P81" Dir="OUT"/>
+		<Port Id="P82" Dir="OUT"/>
+		<Port Id="XLXN_30" Dir="OUT"/>
+		<Port Id="XLXN_38" Dir="OUT"/>
+		<Port Id="XLXN_39" Dir="OUT"/>
+		<Port Id="XLXN_40" Dir="OUT"/>
+		<Port Id="XLXN_41" Dir="OUT"/>
+		<Port Id="XLXN_42" Dir="OUT"/>
+		<Port Id="XLXN_43" Dir="OUT"/>
+		<Port Id="XLXN_44" Dir="OUT"/>
+	</Ifc>
+</Interface>
+

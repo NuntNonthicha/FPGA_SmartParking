@@ -1,0 +1,19 @@
+
+
+
+NET "ir_sensor" LOC = P21;
+NET "PB_1" LOC = P45;
+
+
+NET "P16" LOC = P16;
+
+
+NET "cleartime" LOC = P14;
+NET "PB_2" LOC = P46;
+
+
+NET "P23" LOC = P23;
+
+# PlanAhead Generated physical constraints 
+
+

@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<symbol version="7" name="COUNTER">
+    <symboltype>BLOCK</symboltype>
+    <timestamp>2021-12-15T7:38:43</timestamp>
+    <pin polarity="Input" x="0" y="-992" name="CLR" />
+    <pin polarity="Input" x="0" y="-32" name="CLK" />
+    <pin polarity="Output" x="384" y="-1008" name="M_10_0" />
+    <pin polarity="Output" x="384" y="-944" name="M_10_1" />
+    <pin polarity="Output" x="384" y="-880" name="M_10_2" />
+    <pin polarity="Output" x="384" y="-816" name="M_10_3" />
+    <pin polarity="Output" x="384" y="-752" name="M_1_0" />
+    <pin polarity="Output" x="384" y="-688" name="M_1_1" />
+    <pin polarity="Output" x="384" y="-624" name="M_1_2" />
+    <pin polarity="Output" x="384" y="-560" name="M_1_3" />
+    <pin polarity="Output" x="384" y="-496" name="S_10_0" />
+    <pin polarity="Output" x="384" y="-432" name="S_10_1" />
+    <pin polarity="Output" x="384" y="-368" name="S_10_2" />
+    <pin polarity="Output" x="384" y="-304" name="S_10_3" />
+    <pin polarity="Output" x="384" y="-240" name="S_1_0" />
+    <pin polarity="Output" x="384" y="-176" name="S_1_1" />
+    <pin polarity="Output" x="384" y="-112" name="S_1_2" />
+    <pin polarity="Output" x="384" y="-48" name="S_1_3" />
+    <pin polarity="Output" x="384" y="32" name="P23_82" />
+    <graph>
+        <attrtext style="alignment:BCENTER;fontsize:56;fontname:Arial" attrname="SymbolName" x="192" y="-1032" type="symbol" />
+        <attrtext style="fontsize:24;fontname:Arial" attrname="PinName" x="72" y="-992" type="pin CLR" />
+        <attrtext style="fontsize:24;fontname:Arial" attrname="PinName" x="72" y="-32" type="pin CLK" />
+        <attrtext style="alignment:RIGHT;fontsize:24;fontname:Arial" attrname="PinName" x="312" y="-1008" type="pin M_10_0" />
+        <attrtext style="alignment:RIGHT;fontsize:24;fontname:Arial" attrname="PinName" x="312" y="-944" type="pin M_10_1" />
+        <attrtext style="alignment:RIGHT;fontsize:24;fontname:Arial" attrname="PinName" x="312" y="-880" type="pin M_10_2" />
+        <attrtext style="alignment:RIGHT;fontsize:24;fontname:Arial" attrname="PinName" x="312" y="-816" type="pin M_10_3" />
+        <attrtext style="alignment:RIGHT;fontsize:24;fontname:Arial" attrname="PinName" x="312" y="-752" type="pin M_1_0" />
+        <attrtext style="alignment:RIGHT;fontsize:24;fontname:Arial" attrname="PinName" x="312" y="-688" type="pin M_1_1" />
+        <attrtext style="alignment:RIGHT;fontsize:24;fontname:Arial" attrname="PinName" x="312" y="-624" type="pin M_1_2" />
+        <attrtext style="alignment:RIGHT;fontsize:24;fontname:Arial" attrname="PinName" x="312" y="-560" type="pin M_1_3" />
+        <attrtext style="alignment:RIGHT;fontsize:24;fontname:Arial" attrname="PinName" x="312" y="-496" type="pin S_10_0" />
+        <attrtext style="alignment:RIGHT;fontsize:24;fontname:Arial" attrname="PinName" x="312" y="-432" type="pin S_10_1" />
+        <attrtext style="alignment:RIGHT;fontsize:24;fontname:Arial" attrname="PinName" x="312" y="-368" type="pin S_10_2" />
+        <attrtext style="alignment:RIGHT;fontsize:24;fontname:Arial" attrname="PinName" x="312" y="-304" type="pin S_10_3" />
+        <attrtext style="alignment:RIGHT;fontsize:24;fontname:Arial" attrname="PinName" x="312" y="-240" type="pin S_1_0" />
+        <attrtext style="alignment:RIGHT;fontsize:24;fontname:Arial" attrname="PinName" x="312" y="-176" type="pin S_1_1" />
+        <attrtext style="alignment:RIGHT;fontsize:24;fontname:Arial" attrname="PinName" x="312" y="-112" type="pin S_1_2" />
+        <attrtext style="alignment:RIGHT;fontsize:24;fontname:Arial" attrname="PinName" x="312" y="-48" type="pin S_1_3" />
+        <attrtext style="alignment:RIGHT;fontsize:24;fontname:Arial" attrname="PinName" x="312" y="32" type="pin P23_82" />
+        <line x2="384" y1="32" y2="32" x1="320" />
+        <line x2="0" y1="-992" y2="-992" x1="64" />
+        <line x2="0" y1="-32" y2="-32" x1="64" />
+        <line x2="384" y1="-1008" y2="-1008" x1="320" />
+        <line x2="384" y1="-944" y2="-944" x1="320" />
+        <line x2="384" y1="-880" y2="-880" x1="320" />
+        <line x2="384" y1="-816" y2="-816" x1="320" />
+        <line x2="384" y1="-752" y2="-752" x1="320" />
+        <line x2="384" y1="-688" y2="-688" x1="320" />
+        <line x2="384" y1="-624" y2="-624" x1="320" />
+        <line x2="384" y1="-560" y2="-560" x1="320" />
+        <line x2="384" y1="-496" y2="-496" x1="320" />
+        <line x2="384" y1="-432" y2="-432" x1="320" />
+        <line x2="384" y1="-368" y2="-368" x1="320" />
+        <line x2="384" y1="-304" y2="-304" x1="320" />
+        <line x2="384" y1="-240" y2="-240" x1="320" />
+        <line x2="384" y1="-176" y2="-176" x1="320" />
+        <line x2="384" y1="-112" y2="-112" x1="320" />
+        <line x2="384" y1="-48" y2="-48" x1="320" />
+        <rect width="256" x="64" y="-1024" height="1092" />
+    </graph>
+</symbol>
